@@ -38,14 +38,6 @@ jobs:
                   sys.exit("Local-vault path or reference in public content")
           PY
       - uses: quartz-community/action@v1
-        with:
-          output: site-output
-          upload-pages-artifact: 'false'
-      - name: Render public homepage
-        run: python3 design/render_home.py site-output
-      - uses: actions/upload-pages-artifact@v5
-        with:
-          path: site-output
   deploy:
     needs: build
     environment:
