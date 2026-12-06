@@ -27,11 +27,11 @@ jobs:
           for file in filter(None, files):
               path = pathlib.Path(file)
               parts = path.parts
-              valid = file == "content/index.md" or (
+              valid = file in {"content/index.md", "content/previous-notes.md"} or (
                   len(parts) == 4 and parts[1] == "Summaries" and parts[2] in allowed and path.suffix == ".md"
               )
               if not valid or path.is_symlink():
-                  sys.exit("Only public summaries and the public index may be published")
+                  sys.exit("Only public summaries and approved index pages may be published")
               if any(marker in path.read_text(encoding="utf-8") for marker in (
                   "[[Sources/", "![[", "/Users/", "original_path:", "original_note:", ".sparsebundle"
               )):
