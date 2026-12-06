@@ -1,0 +1,22 @@
+body:has(article) {
+  background: #f8f7f2;
+}
+body:has(article)[saved-theme="dark"],
+html[saved-theme="dark"] body:has(article) {
+  background: #18241c;
+}
+article {
+  font-size: 1.02rem;
+  line-height: 1.82;
+}
+article h1, article h2, .article-title {
+  letter-spacing: -0.045em;
+}
+article h2 {
+  margin-top: 2.1em;
+}
+article blockquote {
+  border-inline-start: .22rem solid #629647;
+  padding-inline-start: 1rem;
+}
+a { text-underline-offset: .18em; }
