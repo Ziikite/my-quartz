@@ -4,6 +4,8 @@ import re
 import subprocess
 
 ROOT = Path("content")
+# Keep the older archive in the collection without treating batch restoration as new publication.
+LEGACY_RESTORATION = "9000c39ba5ff54fa1fa4342be7a38cfec8b3df51"
 CATEGORIES = {
     "UX-Research": "UX·리서치",
     "AI-Automation": "AI·자동화",
@@ -26,18 +28,19 @@ def note_title(path):
     return value.replace("[", "").replace("]", "")
 
 
-def last_commit(paths):
+def registration(paths):
     dates = {}
     data = subprocess.check_output(
-        ["git", "log", "--format=@%ct", "--name-only", "--", "content/Summaries"],
+        ["git", "log", "--diff-filter=A", "--format=@%ct:%H", "--name-only", "--", "content/Summaries"],
         text=True,
     )
-    stamp = 0
+    stamp, commit = 0, ""
     for line in data.splitlines():
-        if line.startswith("@") and line[1:].isdigit():
-            stamp = int(line[1:])
+        if line.startswith("@"):
+            seconds, commit = line[1:].split(":", 1)
+            stamp = int(seconds)
         elif line in paths:
-            dates.setdefault(line, stamp)
+            dates[line] = (commit == LEGACY_RESTORATION, stamp)
     return dates
 
 
@@ -53,21 +56,27 @@ def main():
             paths[path.as_posix()] = (folder, href, link)
     if not paths:
         raise SystemExit("No public summaries found")
-    dates = last_commit(paths)
-    keys = sorted(paths, key=lambda path: (-dates.get(path, 0), paths[path][1]))
+    dates = registration(paths)
+    keys = sorted(paths, key=lambda path: (dates.get(path, (True, 0))[0], -dates.get(path, (True, 0))[1], paths[path][1]))
     for key in keys:
         folder, _, link = paths[key]
         groups[folder].append(link)
-    lines = [
-        "---", "title: 전체 노트", "---", "",
-        "새로 올라온 글과 이전 글을 한곳에서 볼 수 있어요. 아래 주제별 목록에서 모든 공개 요약을 찾을 수 있어요.",
-        "", "## 최근 추가", "",
+    latest = [paths[key][2] for key in keys[:5]]
+    home = [
+        "---", "title: 공개 노트", "---", "",
+        "공개 웹 글에서 실무에 적용해 볼 만한 내용을 짧게 정리합니다.",
+        "", "## 최근 등록", "", *latest,
     ]
-    lines.extend(paths[key][2] for key in keys[:5])
+    lines = [
+        "---", "title: 전체 노트", "aliases:", "  - previous-notes", "---", "",
+        "공개 요약을 주제별로 모았습니다.",
+        "", "## 최근 등록", "", *latest,
+    ]
     for folder, label in CATEGORIES.items():
         if groups[folder]:
             lines.extend(["", f"## {label}", "", *groups[folder]])
-    (ROOT / "previous-notes.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (ROOT / "index.md").write_text("\n".join(home) + "\n", encoding="utf-8")
+    (ROOT / "all-notes.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":

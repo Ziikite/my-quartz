@@ -1,15 +1,18 @@
 ---
 title: 전체 노트
+aliases:
+  - previous-notes
 ---
 
-새로 올라온 글과 이전 글을 한곳에서 볼 수 있어요. 아래 주제별 목록에서 모든 공개 요약을 찾을 수 있어요.
+공개 요약을 주제별로 모았습니다.
 
-## 최근 추가
+## 최근 등록
 
 - [면접 마지막 질문으로 역할의 기대치를 확인하는 법](summaries/life-productivity/interview-closing-questions)
 - [채팅과 GUI를 나누는 기준](summaries/ux-research/hybrid-chat-gui-ux)
 - [공공 AI UX에서 신뢰를 만드는 사용자 통제](summaries/ux-research/public-ai-ux-user-control)
 - [AI가 만든 UI의 컴포넌트 출처를 검증하기](summaries/ai-automation/component-provenance)
+- [AI 워크플로우 및 프롬프트 대방출 - 구조화 요약](summaries/ai-automation/ai-workflows-and-prompts)
 
 ## UX·리서치
 
