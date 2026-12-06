@@ -37,6 +37,8 @@ jobs:
               )):
                   sys.exit("Local-vault path or reference in public content")
           PY
+      - name: Generate all-notes menu
+        run: python3 scripts/build-note-menu.py
       - uses: quartz-community/action@v1
   deploy:
     needs: build

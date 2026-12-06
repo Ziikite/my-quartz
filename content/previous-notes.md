@@ -1,11 +1,20 @@
 ---
-title: 이전 노트
+title: 전체 노트
 ---
 
-UX·리서치, AI·자동화, 제품·비즈니스, 생활·생산성으로 정리한 이전 요약 38개입니다.
+새로 올라온 글과 이전 글을 한곳에서 볼 수 있어요. 아래 주제별 목록에서 모든 공개 요약을 찾을 수 있어요.
+
+## 최근 추가
+
+- [면접 마지막 질문으로 역할의 기대치를 확인하는 법](summaries/life-productivity/interview-closing-questions)
+- [채팅과 GUI를 나누는 기준](summaries/ux-research/hybrid-chat-gui-ux)
+- [공공 AI UX에서 신뢰를 만드는 사용자 통제](summaries/ux-research/public-ai-ux-user-control)
+- [AI가 만든 UI의 컴포넌트 출처를 검증하기](summaries/ai-automation/component-provenance)
 
 ## UX·리서치
 
+- [공공 AI UX에서 신뢰를 만드는 사용자 통제](summaries/ux-research/public-ai-ux-user-control)
+- [채팅과 GUI를 나누는 기준](summaries/ux-research/hybrid-chat-gui-ux)
 - [100만 명의 가상 한국인 대상으로 사용자 리서치하기 - Nemotron Personas Korea 활용](summaries/ux-research/nemotron-korea)
 - [2026년 UX 리서치 직무기술서 - AI 프런티어 기업이 원하는 역량](summaries/ux-research/uxr-job-description-2026)
 - [A/B Testing 101 요약 - 신뢰할 수 있는 UX 실험 설계](summaries/ux-research/ab-testing-101)
@@ -34,6 +43,7 @@ UX·리서치, AI·자동화, 제품·비즈니스, 생활·생산성으로 정�
 
 ## AI·자동화
 
+- [AI가 만든 UI의 컴포넌트 출처를 검증하기](summaries/ai-automation/component-provenance)
 - [AI 시대의 지식과 기술 - 돈 노먼의 제너럴리스트와 스페셜리스트론](summaries/ai-automation/don-norman-knowledge-skills)
 - [AI 워크플로우 및 프롬프트 대방출 - 구조화 요약](summaries/ai-automation/ai-workflows-and-prompts)
 - [Retentive Relevance 논문 요약 - 장기 사용자 가치를 추천 랭킹에 반영하기](summaries/ai-automation/retentive-relevance)
@@ -52,4 +62,5 @@ UX·리서치, AI·자동화, 제품·비즈니스, 생활·생산성으로 정�
 
 ## 생활·생산성
 
+- [면접 마지막 질문으로 역할의 기대치를 확인하는 법](summaries/life-productivity/interview-closing-questions)
 - [동기가 없을 때 어려운 일을 해내는 법 - 구조화 요약](summaries/life-productivity/zero-motivation)
