@@ -1,0 +1,49 @@
+name: Deploy Quartz site to GitHub Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Verify publication scope
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import pathlib, subprocess, sys
+          files = subprocess.check_output(["git", "ls-files", "-z", "--", "content"]).decode().split("\0")
+          allowed = {"AI-Automation", "UX-Research", "Product-Business", "Life-Productivity"}
+          for file in filter(None, files):
+              path = pathlib.Path(file)
+              parts = path.parts
+              valid = file == "content/index.md" or (
+                  len(parts) == 4 and parts[1] == "Summaries" and parts[2] in allowed and path.suffix == ".md"
+              )
+              if not valid or path.is_symlink():
+                  sys.exit("Only public summaries and the public index may be published")
+              if any(marker in path.read_text(encoding="utf-8") for marker in (
+                  "[[Sources/", "![[", "/Users/", "original_path:", "original_note:", ".sparsebundle"
+              )):
+                  sys.exit("Local-vault path or reference in public content")
+          PY
+      - uses: quartz-community/action@v1
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
