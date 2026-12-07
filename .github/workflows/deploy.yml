@@ -23,7 +23,7 @@ jobs:
           python3 - <<'PY'
           import pathlib, subprocess, sys
           files = subprocess.check_output(["git", "ls-files", "-z", "--", "content"]).decode().split("\0")
-          allowed = {"AI-Automation", "UX-Research", "Product-Business", "Life-Productivity"}
+          allowed = {"AI-Automation", "UX-Research", "Product-Business", "Life-Productivity", "Service-Planning", "Design-Reference"}
           for file in filter(None, files):
               path = pathlib.Path(file)
               parts = path.parts

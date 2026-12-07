@@ -11,6 +11,8 @@ CATEGORIES = {
     "AI-Automation": "AI·자동화",
     "Product-Business": "제품·비즈니스",
     "Life-Productivity": "생활·생산성",
+    "Service-Planning": "서비스 기획",
+    "Design-Reference": "디자인 레퍼런스",
 }
 
 
