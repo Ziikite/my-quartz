@@ -2,3 +2,49 @@ extends: default
 configuration:
   pageTitle: 공개 노트
   baseUrl: ziikite.github.io/my-quartz
+  locale: ko-KR
+  theme:
+    # The site shows Pretendard (loaded and applied in quartz/styles/custom.scss). These names are
+    # Google Fonts so the OG image plugin, which fetches theme fonts from Google, can render Korean.
+    fontOrigin: local
+    typography:
+      header: Noto Sans KR
+      body: Noto Sans KR
+    colors:
+      lightMode:
+        light: "#ffffff"
+        lightgray: "#e5e8eb"
+        gray: "#6b7684"
+        darkgray: "#4e5968"
+        dark: "#191f28"
+        secondary: "#1b64da"
+        tertiary: "#3182f6"
+        highlight: rgba(49, 130, 246, 0.08)
+        textHighlight: "#fff3b088"
+      darkMode:
+        light: "#17171c"
+        lightgray: "#2f2f37"
+        gray: "#8b95a1"
+        darkgray: "#c4cad2"
+        dark: "#f2f4f6"
+        secondary: "#4c9aff"
+        tertiary: "#8cbcff"
+        highlight: rgba(76, 154, 255, 0.14)
+        textHighlight: "#b3aa0288"
+plugins:
+  - source: "@quartz-community/explorer"
+    options:
+      mapFn: "(node) => { const names = { 'summaries': '노트', 'ai-automation': 'AI·자동화', 'ux-research': 'UX·리서치', 'product-business': '제품·비즈니스', 'life-productivity': '생활·생산성' }; if (node.isFolder && names[node.slugSegment]) node.displayName = names[node.slugSegment] }"
+  - source: "@quartz-community/note-properties"
+    options:
+      hidePropertiesView: true
+  - source: "@quartz-community/tag-list"
+    enabled: true
+  - source: "@quartz-community/breadcrumbs"
+    options:
+      rootName: 홈
+  - source: "@quartz-community/footer"
+    options:
+      links:
+        GitHub: https://github.com/Ziikite/my-quartz
+        Discord Community: null
