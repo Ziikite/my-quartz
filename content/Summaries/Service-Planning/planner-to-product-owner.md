@@ -41,6 +41,6 @@ tags: ["서비스기획","제품전략"]
 
 ## 관련 노트
 
-- [회사 안에서 잘하는 일과 어디서나 설명할 수 있는 역량 구분하기](https://ziikite.github.io/my-quartz/summaries/product-business/planner-growth-beyond-one-company)
-- [토스페이먼츠 PM은 해결책보다 문제의 범위를 먼저 좁힌다](https://ziikite.github.io/my-quartz/summaries/product-business/tosspayments-pm-problem-framing)
-- [직무를 바꿀 때 이전 경험을 제품 판단으로 연결하기](https://ziikite.github.io/my-quartz/summaries/product-business/planner-career-transfer-skills)
+- [회사 안에서 잘하는 일과 어디서나 설명할 수 있는 역량 구분하기](https://ziikite.github.io/my-quartz/summaries/service-planning/planner-growth-beyond-one-company)
+- [토스페이먼츠 PM은 해결책보다 문제의 범위를 먼저 좁힌다](https://ziikite.github.io/my-quartz/summaries/service-planning/tosspayments-pm-problem-framing)
+- [직무를 바꿀 때 이전 경험을 제품 판단으로 연결하기](https://ziikite.github.io/my-quartz/summaries/service-planning/planner-career-transfer-skills)

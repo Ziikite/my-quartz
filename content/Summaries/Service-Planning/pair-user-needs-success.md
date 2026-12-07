@@ -43,5 +43,5 @@ Google PAIR 가이드를 해설한 글이며 특정 서비스에서 측정한 �
 
 ## 관련 노트
 
-- [사용자 니즈를 데이터 요구사항으로 바꾸기](https://ziikite.github.io/my-quartz/summaries/product-business/pair-data-collection-evaluation)
-- [AI 기술이 아직 준비되지 않았을 때 서비스 기획에서 정할 것](https://ziikite.github.io/my-quartz/summaries/product-business/ai-readiness-product-planning)
+- [사용자 니즈를 데이터 요구사항으로 바꾸기](https://ziikite.github.io/my-quartz/summaries/service-planning/pair-data-collection-evaluation)
+- [AI 기술이 아직 준비되지 않았을 때 서비스 기획에서 정할 것](https://ziikite.github.io/my-quartz/summaries/service-planning/ai-readiness-product-planning)

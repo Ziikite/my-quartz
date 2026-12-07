@@ -41,5 +41,5 @@ tags: ["서비스기획","AI-자동화"]
 
 ## 관련 노트
 
-- [사용자 니즈를 데이터 요구사항으로 바꾸기](https://ziikite.github.io/my-quartz/summaries/product-business/pair-data-collection-evaluation)
-- [AI를 넣기 전에 사용자 문제와 성공 기준 정하기](https://ziikite.github.io/my-quartz/summaries/product-business/pair-user-needs-success)
+- [사용자 니즈를 데이터 요구사항으로 바꾸기](https://ziikite.github.io/my-quartz/summaries/service-planning/pair-data-collection-evaluation)
+- [AI를 넣기 전에 사용자 문제와 성공 기준 정하기](https://ziikite.github.io/my-quartz/summaries/service-planning/pair-user-needs-success)

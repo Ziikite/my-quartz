@@ -43,5 +43,5 @@ PAIR의 해설 글이다. 균형 표집은 목적과 분포에 따라 정할 설
 
 ## 관련 노트
 
-- [AI 기술이 아직 준비되지 않았을 때 서비스 기획에서 정할 것](https://ziikite.github.io/my-quartz/summaries/product-business/ai-readiness-product-planning)
-- [AI를 넣기 전에 사용자 문제와 성공 기준 정하기](https://ziikite.github.io/my-quartz/summaries/product-business/pair-user-needs-success)
+- [AI 기술이 아직 준비되지 않았을 때 서비스 기획에서 정할 것](https://ziikite.github.io/my-quartz/summaries/service-planning/ai-readiness-product-planning)
+- [AI를 넣기 전에 사용자 문제와 성공 기준 정하기](https://ziikite.github.io/my-quartz/summaries/service-planning/pair-user-needs-success)

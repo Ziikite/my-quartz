@@ -41,4 +41,4 @@ tags: ["서비스기획","기획기본기"]
 
 ## 관련 노트
 
-- [익숙한 기획 용어를 팀이 같은 뜻으로 쓰는지 확인하기](https://ziikite.github.io/my-quartz/summaries/product-business/planner-define-familiar-terms)
+- [익숙한 기획 용어를 팀이 같은 뜻으로 쓰는지 확인하기](https://ziikite.github.io/my-quartz/summaries/service-planning/planner-define-familiar-terms)

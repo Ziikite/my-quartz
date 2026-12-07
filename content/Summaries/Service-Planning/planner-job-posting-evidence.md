@@ -41,4 +41,4 @@ tags: ["서비스기획","포트폴리오"]
 
 ## 관련 노트
 
-- [서비스 기획 포트폴리오에서 프로젝트를 줄이고 판단을 보여주기](https://ziikite.github.io/my-quartz/summaries/product-business/planner-portfolio-case-selection)
+- [서비스 기획 포트폴리오에서 프로젝트를 줄이고 판단을 보여주기](https://ziikite.github.io/my-quartz/summaries/service-planning/planner-portfolio-case-selection)

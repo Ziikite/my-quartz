@@ -41,5 +41,5 @@ tags: ["서비스기획","커리어"]
 
 ## 관련 노트
 
-- [직무를 바꿀 때 이전 경험을 제품 판단으로 연결하기](https://ziikite.github.io/my-quartz/summaries/product-business/planner-career-transfer-skills)
-- [서비스 기획에서 PO로 갈 때 책임의 범위가 어떻게 달라지나](https://ziikite.github.io/my-quartz/summaries/product-business/planner-to-product-owner)
+- [직무를 바꿀 때 이전 경험을 제품 판단으로 연결하기](https://ziikite.github.io/my-quartz/summaries/service-planning/planner-career-transfer-skills)
+- [서비스 기획에서 PO로 갈 때 책임의 범위가 어떻게 달라지나](https://ziikite.github.io/my-quartz/summaries/service-planning/planner-to-product-owner)

@@ -41,5 +41,5 @@ tags: ["서비스기획","커리어"]
 
 ## 관련 노트
 
-- [회사 안에서 잘하는 일과 어디서나 설명할 수 있는 역량 구분하기](https://ziikite.github.io/my-quartz/summaries/product-business/planner-growth-beyond-one-company)
-- [서비스 기획에서 PO로 갈 때 책임의 범위가 어떻게 달라지나](https://ziikite.github.io/my-quartz/summaries/product-business/planner-to-product-owner)
+- [회사 안에서 잘하는 일과 어디서나 설명할 수 있는 역량 구분하기](https://ziikite.github.io/my-quartz/summaries/service-planning/planner-growth-beyond-one-company)
+- [서비스 기획에서 PO로 갈 때 책임의 범위가 어떻게 달라지나](https://ziikite.github.io/my-quartz/summaries/service-planning/planner-to-product-owner)

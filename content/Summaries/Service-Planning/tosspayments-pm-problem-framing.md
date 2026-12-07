@@ -41,4 +41,4 @@ PM의 일은 데이터 해석으로 끝나지 않는다. 개발·디자인·운�
 
 ## 관련 노트
 
-- [서비스 기획에서 PO로 갈 때 책임의 범위가 어떻게 달라지나](https://ziikite.github.io/my-quartz/summaries/product-business/planner-to-product-owner)
+- [서비스 기획에서 PO로 갈 때 책임의 범위가 어떻게 달라지나](https://ziikite.github.io/my-quartz/summaries/service-planning/planner-to-product-owner)

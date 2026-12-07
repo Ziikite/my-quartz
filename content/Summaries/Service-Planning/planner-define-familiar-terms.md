@@ -41,4 +41,4 @@ tags: ["서비스기획","기획기본기"]
 
 ## 관련 노트
 
-- [기획 용어를 빨리 확인하되 첫 검색 결과를 정답으로 쓰지 않기](https://ziikite.github.io/my-quartz/summaries/product-business/planner-check-concept-sources)
+- [기획 용어를 빨리 확인하되 첫 검색 결과를 정답으로 쓰지 않기](https://ziikite.github.io/my-quartz/summaries/service-planning/planner-check-concept-sources)

@@ -41,4 +41,4 @@ tags: ["서비스기획","포트폴리오"]
 
 ## 관련 노트
 
-- [서비스 기획 공고를 산출물보다 기여 증거로 읽기](https://ziikite.github.io/my-quartz/summaries/product-business/planner-job-posting-evidence)
+- [서비스 기획 공고를 산출물보다 기여 증거로 읽기](https://ziikite.github.io/my-quartz/summaries/service-planning/planner-job-posting-evidence)

@@ -41,4 +41,4 @@ tags: ["서비스기획","제품전략"]
 
 ## 관련 노트
 
-- [토스페이먼츠 PM은 해결책보다 문제의 범위를 먼저 좁힌다](https://ziikite.github.io/my-quartz/summaries/product-business/tosspayments-pm-problem-framing)
+- [토스페이먼츠 PM은 해결책보다 문제의 범위를 먼저 좁힌다](https://ziikite.github.io/my-quartz/summaries/service-planning/tosspayments-pm-problem-framing)

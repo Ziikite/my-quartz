@@ -41,4 +41,4 @@ tags: ["서비스기획","협업"]
 
 ## 관련 노트
 
-- [경쟁사 기능을 따라 만들기 전에 검증할 세 가지](https://ziikite.github.io/my-quartz/summaries/product-business/planner-strategy-mistakes)
+- [경쟁사 기능을 따라 만들기 전에 검증할 세 가지](https://ziikite.github.io/my-quartz/summaries/service-planning/planner-strategy-mistakes)
