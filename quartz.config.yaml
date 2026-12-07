@@ -34,7 +34,7 @@ configuration:
 plugins:
   - source: "@quartz-community/explorer"
     options:
-      mapFn: "(node) => { const names = { 'summaries': '노트', 'ai-automation': 'AI·자동화', 'ux-research': 'UX·리서치', 'product-business': '제품·비즈니스', 'life-productivity': '생활·생산성', 'service-planning': '서비스 기획', 'design-reference': '디자인 레퍼런스' }; if (node.isFolder && names[node.slugSegment]) node.displayName = names[node.slugSegment] }"
+      mapFn: "(node) => { const names = { 'summaries': '노트', 'ai-automation': 'AI·자동화', 'ux-research': 'UX·리서치', 'product-business': '제품·비즈니스', 'life-productivity': '생활·생산성', 'service-planning': '서비스 기획', 'design-reference': '디자인 레퍼런스', 'book-reviews': '독후감' }; if (node.isFolder && names[node.slugSegment]) node.displayName = names[node.slugSegment] }"
   - source: "@quartz-community/note-properties"
     options:
       hidePropertiesView: true

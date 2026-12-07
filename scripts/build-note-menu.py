@@ -13,6 +13,7 @@ CATEGORIES = {
     "Life-Productivity": "생활·생산성",
     "Service-Planning": "서비스 기획",
     "Design-Reference": "디자인 레퍼런스",
+    "Book-Reviews": "독후감",
 }
 
 
