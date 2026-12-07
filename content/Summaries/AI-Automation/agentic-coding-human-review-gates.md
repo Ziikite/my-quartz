@@ -43,5 +43,5 @@ B마트 WMS 팀은 설계 문서와 코드 변경안을 사람이 승인하는 �
 
 ## 관련 노트
 
-- [AI가 최신 정책을 읽는 지식저장소](https://ziikite.github.io/my-quartz/summaries/ai-automation/wms-current-policy-knowledge-base)
+- [AI가 최신 정책을 읽는 지식저장소](https://ziikite.github.io/my-quartz/summaries/service-planning/wms-current-policy-knowledge-base)
 - [Claude Code 코드 모드 단일 작업 벤치마크](https://ziikite.github.io/my-quartz/summaries/ai-automation/claude-code-code-mode-benchmark)
