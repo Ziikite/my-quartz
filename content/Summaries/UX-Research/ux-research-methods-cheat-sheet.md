@@ -46,4 +46,4 @@ NN/G는 리서치 활동을 발견·탐색·검증·경청의 네 단계에 연�
 ## 출처
 
 - [Susan Farrell, Maria Rosala, UX Research Cheat Sheet](<https://www.nngroup.com/articles/ux-research-cheat-sheet/>)
-- [NN/G의 방법 선택 가이드](<https://www.nngroup.com/articles/when-to-use-which-ux-research-methods/>)
+- [NN/G의 방법 선택 가이드](<https://www.nngroup.com/articles/which-ux-research-methods/>)
