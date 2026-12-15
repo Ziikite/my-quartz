@@ -48,3 +48,14 @@ tags: ["UX-리서치", "AI-자동화", "서비스기획", "의사결정", "브�
 ## 관련 노트
 
 - [약관 동의율과 실제 이해를 따로 측정하기](https://ziikite.github.io/my-quartz/summaries/service-planning/toss-terms-comprehension-ux)
+
+## 함께 정정한 UX 브리핑
+
+- [AI의 ‘X가 아니라 Y’ 말투: 문장보다 중요한 상대에 대한 기대](https://ziikite.github.io/my-quartz/summaries/ux-research/ai-contrastive-negation)
+- [소셜 피드의 격한 부정 콘텐츠를 줄이면 일일 만족도가 오를까](https://ziikite.github.io/my-quartz/summaries/ux-research/social-feed-wellbeing)
+- [UX 실무자가 AI를 잘 쓰기 위해 익힐 여섯 가지](https://ziikite.github.io/my-quartz/summaries/ux-research/ai-ux-six-proficiencies)
+- [생성형 AI가 흔해지면 커뮤니티에 어떤 질문이 남을까](https://ziikite.github.io/my-quartz/summaries/ux-research/generative-ai-community-questions)
+- [AI가 해석한 분석 의도를 사용자가 확인하고 고치는 법](https://ziikite.github.io/my-quartz/summaries/ux-research/visual-analytics-intent-repair)
+- [원격 조작 숙련도는 도구 끝보다 팔의 움직임에서 드러났다](https://ziikite.github.io/my-quartz/summaries/ux-research/surgical-teleoperation-kinematics)
+- [ChromaScribe: AI가 붙인 인터뷰 코드에서 원음으로 돌아가는 UX](https://ziikite.github.io/my-quartz/summaries/ux-research/chromascribe-evidence-tracing)
+- [움직이는 학습 경험에서 ‘시작 전 편안함’을 측정하는 법](https://ziikite.github.io/my-quartz/summaries/ux-research/embodied-learning-expected-comfort)
