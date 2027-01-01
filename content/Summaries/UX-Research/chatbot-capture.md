@@ -59,3 +59,7 @@ tags: ["UX-리서치", "AI-자동화", "서비스기획", "의사결정", "브�
 - [원격 조작 숙련도는 도구 끝보다 팔의 움직임에서 드러났다](https://ziikite.github.io/my-quartz/summaries/ux-research/surgical-teleoperation-kinematics)
 - [ChromaScribe: AI가 붙인 인터뷰 코드에서 원음으로 돌아가는 UX](https://ziikite.github.io/my-quartz/summaries/ux-research/chromascribe-evidence-tracing)
 - [움직이는 학습 경험에서 ‘시작 전 편안함’을 측정하는 법](https://ziikite.github.io/my-quartz/summaries/ux-research/embodied-learning-expected-comfort)
+
+## 이어 읽기: 2027-01-02 브리핑
+- [Noemia: 음성 AI 대화의 공유 사고 공간과 주의 비용](./noemia-shared-thought-space)
+- [AI의 동의와 칭찬: 아첨 인식과 실제 태도 변화의 차이](./ai-sycophancy-agreement-praise)
