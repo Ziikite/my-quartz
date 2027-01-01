@@ -101,3 +101,7 @@ title: "Ureka 제작기 - 조직의 인사이트를 자산화하는 GraphRAG 구
 ## 출처
 
 - [원문 보기](<https://www.bucketplace.com/post/2026-07-08-ureka-%EC%A0%9C%EC%9E%91%EA%B8%B0-%EC%9D%B8%EC%82%AC%EC%9D%B4%ED%8A%B8%EB%8A%94-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%A1%B0%EC%A7%81%EC%9D%98-%EC%9E%90%EC%82%B0%EC%9D%B4-%EB%90%A0%EA%B9%8C/>)
+
+## 관련 노트
+
+- [쏘카 parking-brain - AI가 구현 전에 도메인 규칙을 확인하는 지식 그래프](https://ziikite.github.io/my-quartz/summaries/ai-automation/socar-parking-brain-knowledge-graph)

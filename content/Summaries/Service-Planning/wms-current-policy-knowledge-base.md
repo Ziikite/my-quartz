@@ -45,3 +45,4 @@ B마트 WMS 팀은 GitLab에 과제별 근거 기록과 기능별 현행 정책�
 
 - [AI 코딩에서 사람이 승인할 두 지점](https://ziikite.github.io/my-quartz/summaries/ai-automation/agentic-coding-human-review-gates)
 - [AI 워크플로와 프롬프트](https://ziikite.github.io/my-quartz/summaries/ai-automation/ai-workflows-and-prompts)
+- [쏘카 parking-brain - AI가 구현 전에 도메인 규칙을 확인하는 지식 그래프](https://ziikite.github.io/my-quartz/summaries/ai-automation/socar-parking-brain-knowledge-graph)
